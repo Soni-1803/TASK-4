@@ -1,0 +1,71 @@
+{
+  "nbformat": 4,
+  "nbformat_minor": 0,
+  "metadata": {
+    "colab": {
+      "provenance": []
+    },
+    "kernelspec": {
+      "name": "python3",
+      "display_name": "Python 3"
+    },
+    "language_info": {
+      "name": "python"
+    }
+  },
+  "cells": [
+    {
+      "cell_type": "code",
+      "execution_count": 1,
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "U27jK7lZIyGw",
+        "outputId": "da700855-5433-4dda-85ad-b6386810ec70"
+      },
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "Status: Optimal\n",
+            "Product A units: 30.0\n",
+            "Product B units: 10.0\n",
+            "Maximum Profit: ₹ 1500.0\n"
+          ]
+        }
+      ],
+      "source": [
+        "# TASK 4: OPTIMIZATION MODEL (Single Program)\n",
+        "\n",
+        "# Step 1: Import library\n",
+        "from pulp import *\n",
+        "\n",
+        "# Step 2: Create problem\n",
+        "model = LpProblem(\"Profit_Maximization\", LpMaximize)\n",
+        "\n",
+        "# Step 3: Decision variables\n",
+        "A = LpVariable('Product_A', lowBound=0, cat='Integer')\n",
+        "B = LpVariable('Product_B', lowBound=0, cat='Integer')\n",
+        "\n",
+        "# Step 4: Objective function\n",
+        "model += 40 * A + 30 * B\n",
+        "\n",
+        "# Step 5: Constraints\n",
+        "model += A + B <= 40\n",
+        "model += A <= 30\n",
+        "model += B <= 20\n",
+        "\n",
+        "# Step 6: Solve model\n",
+        "model.solve()\n",
+        "\n",
+        "# Step 7: Output\n",
+        "print(\"Status:\", LpStatus[model.status])\n",
+        "print(\"Product A units:\", A.varValue)\n",
+        "print(\"Product B units:\", B.varValue)\n",
+        "print(\"Maximum Profit: ₹\", value(model.objective))"
+      ]
+    }
+  ]
+}
