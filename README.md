@@ -20,3 +20,7 @@ After defining the model, the next step was solving the optimization problem. Th
 The final stage of the task involved interpreting and presenting the results. The optimal production quantities for each product and the corresponding maximum profit were displayed clearly as output. Interpreting these results is crucial because decision-makers rely on such insights to take informed actions. This task highlighted how optimization models provide clear and actionable solutions that can be directly applied in business contexts.
 By completing Task–4, I gained practical experience in optimization techniques and learned how to model and solve linear programming problems using Python. I also developed a better understanding of how constraints impact decision-making and how optimization helps in achieving the best possible outcome under given limitations. This task strengthened my analytical thinking skills and demonstrated the practical importance of optimization in data science and business analytics.
 Overall, Task–4 provided valuable exposure to optimization modeling and reinforced the significance of mathematical and computational approaches in solving real-world business problems. It helped me understand how data science techniques extend beyond prediction and analysis to include strategic decision-making and resource optimization.
+
+#OUTPUT
+
+<img width="299" height="100" alt="Image" src="https://github.com/user-attachments/assets/1aa751ac-232b-4b2b-a401-cd3c87d95d3c" />
